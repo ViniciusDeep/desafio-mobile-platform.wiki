@@ -1,4 +1,4 @@
-## Arquitetura
+## Arquitetura:
 
 A arquitetura do projeto é visada pensando em garantir maior manutenabilidade do código, com código desacoplado que nos possibilita realizar testes de maneira mais exata, para isso decidimos por usar o [Clean Swift (VIP)](https://clean-swift.com/handbook/)
 
@@ -12,4 +12,10 @@ Presenter: Responsável pela lógica de apresentação
 
 ![](https://zonneveld.dev/wp-content/uploads/2019/05/VIP-CleanSwift-cycle.png)
 
-Abaixo um exemplo de um caso de uso simples:
+## Módulos:
+
+A modularização foi definida nos seguintes módulos:
+
+- OUIKit: Módulo com componentes de UI e segmentações de UI
+- ONetwork: Módulo com a camada de network.
+- Desafio: Módulo principal do app com as seguintes scenes
